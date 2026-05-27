@@ -1,11 +1,9 @@
 local M = {}
 M.colors = {
 	-- Backgrounds
-	bg = "#505637",
 	bg= "#484d31",
-	bg_dark = "#484d31",
-	bg_light = "#59603e",
-
+	bg_dark = "#43482f",
+	bg_light = "#5c6240",
 	-- Foregrounds
 	fg = "#d8dcc8",
 	fg_dark = "#b8bea6",

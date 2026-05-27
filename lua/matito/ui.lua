@@ -15,7 +15,7 @@ return function(c)
 
   set("StatusLine", {
     fg = c.fg,
-    bg = c.bg_dark,
+    bg = c.bg,
   })
 
   set("StatusLineNC", {
@@ -25,7 +25,7 @@ return function(c)
 
   set("TabLine", {
     fg = c.fg_muted,
-    bg = c.bg_dark,
+    bg = c.red,
   })
 
   set("TabLineSel", {

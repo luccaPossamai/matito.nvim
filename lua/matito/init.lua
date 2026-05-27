@@ -20,6 +20,7 @@ function M.setup(opts)
 
 	require("matito.integrations.telescope")(c, opts)
 	require("matito.integrations.cmp")(c, opts)
+	require("matito.integrations.ibl")(c, opts)
 end
 
 return M
